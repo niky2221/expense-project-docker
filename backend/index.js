@@ -41,7 +41,7 @@ function validateTransaction(body) {
 // ── routes ───────────────────────────────────────────────────────────────────
 
 app.get('/health', (req, res) => {
-    res.json("This is health check for blue-1.0.0");
+    res.json("This is health check for green-2.0.0");
 });
 
 // GET all transactions
